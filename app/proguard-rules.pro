@@ -26,3 +26,10 @@
 -dontwarn javax.lang.model.element.Modifier
 
 -dontwarn javax.annotation.**
+
+# Navigation reads app:argType by class name (Class.forName) when it inflates the nav
+# graph, so nav argument classes must keep their names or release crashes at launch
+# with ClassNotFoundException (e.g. ReminderDataItem in main_navigation.xml).
+# Covers every Parcelable/Serializable in the app, so new nav arguments are safe too.
+-keepnames class com.udacity.project4.** implements android.os.Parcelable
+-keepnames class com.udacity.project4.** implements java.io.Serializable

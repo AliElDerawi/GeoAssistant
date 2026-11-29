@@ -33,7 +33,7 @@ android {
 
     buildTypes {
         release {
-//            debuggable = false
+            debuggable = false
             minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
             // Only used if androidTest ever runs against release (testBuildType "release")

@@ -33,10 +33,22 @@ android {
 
     buildTypes {
         release {
-            minifyEnabled false
+            debuggable = false
+            minifyEnabled true
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Only used if androidTest ever runs against release (testBuildType "release")
+            testProguardFiles 'proguard-test-rules.pro'
+        }
+
+        debug {
+            minifyEnabled true
+            // proguard-debug-test-keep.pro keeps the app code the androidTest APK calls
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro', 'proguard-debug-test-keep.pro'
+            // R8 rules for the androidTest APK only (proguardFiles above don't apply to it)
+            testProguardFiles 'proguard-test-rules.pro'
         }
     }
+
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_21
         targetCompatibility JavaVersion.VERSION_21

@@ -12,3 +12,15 @@
 /captures
 .externalNativeBuild
 .cxx
+
+# Secrets: never commit (CI creates them from GitHub Actions secrets)
+secrets.properties
+app/google-services.json
+*.jks
+*.keystore
+keystore.properties
+
+# Built APKs/bundles from "Generate Signed App Bundle / APK" (publish them on GitHub Releases)
+app/release/
+*.apk
+*.aab

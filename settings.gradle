@@ -15,5 +15,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Project4"
+rootProject.name = "GeoAssistant"
 include ':app'

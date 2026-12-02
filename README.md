@@ -40,6 +40,20 @@ This project demonstrates:
 
 #### **Note**: Many improvements and features in this project are not included in the Project Rubric as it was initially a project for the Udacity Nanodegree Program.
 
+## Try the App
+
+- Scan the QR code below with your Android device to download and install the latest APK directly:
+
+
+<div align="center">
+   <img src="./images/app_link.png" alt="Download APK"/>
+   <p><strong>Download APK.</p>
+</div>  
+
+Alternatively, click [here](https://github.com/AliElDerawi/GeoAssistant/releases/download/release/GeoAssistant.apk) to download it directly.
+
+- **you may need to enable "Install from unknown sources" in your settings**
+
 ## Snapshots from the App
 
 ### Phone Screens (Portrait)  

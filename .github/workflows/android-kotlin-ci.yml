@@ -51,6 +51,16 @@ jobs:
       - name: Run Android Lint
         run: ./gradlew lintDebug
 
-      # Step 9: Run Unit Tests
+      # Step 9: Cache Robolectric's Android SDK jars (~150 MB)
+      # Robolectric downloads them from Maven Central into ~/.m2 while the tests run, outside
+      # Gradle's cache, so without this any Maven Central error fails every test class.
+      - name: Cache Robolectric SDK jars
+        uses: actions/cache@v5
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-${{ runner.os }}-${{ hashFiles('gradle/libs.versions.toml') }}
+          restore-keys: robolectric-${{ runner.os }}-
+
+      # Step 10: Run Unit Tests
       - name: Run Unit Tests
         run: ./gradlew testDebugUnitTest

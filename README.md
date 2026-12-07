@@ -166,4 +166,4 @@ Check my **[GitHub profile](https://github.com/AliElDerawi)**.
 This project is open-source and licensed under the Apache 2.0 License. The LICENSE file in this repository provides more details
 
 [ci-image]: https://img.shields.io/github/actions/workflow/status/AliElDerawi/GeoAssistant/android-kotlin-ci.yml?label=Build%20Status&logo=github
-[ci]: https://github.com/AliElDerawi/GeoAssistant/actions?query=workflow%3ABuild
+[ci]: https://github.com/AliElDerawi/GeoAssistant/actions/workflows/android-kotlin-ci.yml
